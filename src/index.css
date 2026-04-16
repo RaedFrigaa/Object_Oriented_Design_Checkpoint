@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color: #d7e1ff;
+  background:
+    radial-gradient(circle at top, rgba(103, 80, 255, 0.35), transparent 40%),
+    linear-gradient(180deg, #0b1020 0%, #111827 100%);
+  font-family: "Inter", system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.app-shell {
+  width: min(1080px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero-card,
+.card {
+  background: rgba(10, 15, 28, 0.78);
+  border: 1px solid rgba(175, 191, 255, 0.14);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+  backdrop-filter: blur(14px);
+}
+
+.hero-card {
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  color: #8ca0ff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  line-height: 0.95;
+  color: #f8fbff;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+  color: #f1f5ff;
+}
+
+.hero-card p:last-child {
+  margin-top: 14px;
+  max-width: 60ch;
+  color: #aebbe3;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.two-up {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card {
+  padding: 20px;
+}
+
+.card ul {
+  padding-left: 18px;
+  color: #c6d0f7;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+  border-radius: 14px;
+  border: 1px solid rgba(175, 191, 255, 0.16);
+}
+
+input,
+select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #f5f7ff;
+}
+
+button {
+  padding: 11px 14px;
+  color: #f7f8ff;
+  background: linear-gradient(135deg, #6d7cff, #9a63ff);
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+@media (max-width: 860px) {
+  .grid,
+  .two-up {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell {
+    width: min(100%, calc(100% - 20px));
+    padding-top: 18px;
+  }
+}
